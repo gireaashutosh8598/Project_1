@@ -24,3 +24,5 @@ The API is served at `http://localhost:5000/api` by default. Set `VITE_API_URL` 
 - `GET, POST /api/applications`
 - `PATCH, DELETE /api/applications/:id`
 - `POST /api/applications/:id/notes`
+
+ Currently working on the login feature.
