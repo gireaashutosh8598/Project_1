@@ -1,0 +1,11 @@
+import { Router } from 'express';
+import auth from '../middleware/auth.js';
+import { addNote, createApplication, deleteApplication, listApplications, updateApplication } from '../controllers/applicationController.js';
+const router = Router();
+router.use(auth);
+router.get('/', listApplications);
+router.post('/', createApplication);
+router.patch('/:id', updateApplication);
+router.delete('/:id', deleteApplication);
+router.post('/:id/notes', addNote);
+export default router;
